@@ -2,4 +2,4 @@
 
 Testing Jenkins webhook trigger
 
-I love myself
+I love myself.
